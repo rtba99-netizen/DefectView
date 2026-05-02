@@ -1,0 +1,6 @@
+@DefectView.API_HostAddress = http://localhost:5276
+
+GET {{DefectView.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
